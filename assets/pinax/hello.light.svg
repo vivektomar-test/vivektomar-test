@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200">
-  <style>
-    .cursor { animation: blink 1.2s steps(1) infinite }
-    @keyframes blink { 50% { opacity: 0 } }
-    @media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
-  </style>
-  <rect x="1" y="1" width="958" height="198" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
-  <text x="48" y="92" font-family="monospace" font-size="22" fill="#396583">&gt; hello, I'm</text>
-  <text x="48" y="142" font-family="monospace" font-size="40" font-weight="700" fill="#1f2328">vivektomar-test<tspan class="cursor" fill="#396583">_</tspan></text></svg>
